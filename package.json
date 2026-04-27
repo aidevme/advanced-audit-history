@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.25.1",
-    "@microsoft/eslint-plugin-power-apps": "^0.2.51",
+    "@microsoft/eslint-plugin-power-apps": "^0.5.0",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/exec": "^6.0.3",
     "@semantic-release/git": "^10.0.1",
@@ -38,7 +38,7 @@
     "@types/react": "^16.14.60",
     "@types/react-dom": "^16.9.24",
     "cross-env": "^10.1.0",
-    "eslint-plugin-promise": "^7.1.0",
+    "eslint-plugin-promise": "^7.3.0",
     "eslint-plugin-react": "^7.37.2",
     "globals": "^15.15.0",
     "pcf-scripts": "^1",
@@ -46,7 +46,7 @@
     "react": "^16.14.0",
     "semantic-release": "^24.2.0",
     "typescript": "^5.8.3",
-    "typescript-eslint": "8.44.0",
-    "webpack-bundle-analyzer": "^5.2.0"
+    "typescript-eslint": "8.59.0",
+    "webpack-bundle-analyzer": "^5.3.0"
   }
 }
